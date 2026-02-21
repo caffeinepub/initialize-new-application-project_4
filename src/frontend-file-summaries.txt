@@ -1,0 +1,9 @@
+{
+  "frontend/src/App.tsx": "Main application component with comprehensive click event logging, error handling, backend connection status indicators, and interactive demo section for testing the greet function.",
+  "frontend/src/index.css": "Global styles with OKLCH-based warm earthy color palette (terracotta, sage green, cream) and custom typography using Outfit and Inter fonts.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom earthy color tokens, display font family, and varied border-radius utilities.",
+  "frontend/src/hooks/useQueries.ts": "React Query hook for the greet function with detailed console logging, error handling, and retry logic for failed queries.",
+  "frontend/src/components/ErrorBoundary.tsx": "React error boundary component that catches and displays runtime errors with user-friendly messages and detailed debugging information in development mode.",
+  "frontend/src/hooks/useActor.ts": "Backend actor initialization hook with comprehensive logging, error tracking, retry logic, and proper state management for both authenticated and anonymous actors.",
+  "frontend/src/main.tsx": "Application entry point with ErrorBoundary wrapper, QueryClient configuration with retry behavior, and initialization logging for debugging."
+}
