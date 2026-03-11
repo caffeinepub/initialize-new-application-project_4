@@ -1,0 +1,16 @@
+{
+  "backend/main.mo": "Motoko actor with a single public `greet` function that takes a name parameter and returns a greeting string.",
+  "feature_evidence.json": "Feature evidence report documenting three debugging/verification features related to click handlers, backend connection, and error boundaries with associated test IDs and confidence levels.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of seven frontend files describing the main app component, styling, hooks for queries and actor management, error boundary, and entry point.",
+  "frontend/index.css": "Tailwind CSS base configuration with custom CSS variables for light and dark themes using OKLCH color space with neutral grayscale palette.",
+  "frontend/index.html": "HTML entry point with root div and module script reference to main.tsx for the React application.",
+  "frontend/src/App.tsx": "Main React application component with comprehensive logging, backend actor integration, greeting demo functionality, and a multi-section landing page layout with header, hero, features, and demo sections.",
+  "frontend/src/components/ErrorBoundary.tsx": "React error boundary class component that catches runtime errors and displays user-friendly error UI with optional detailed stack traces in development mode.",
+  "frontend/src/hooks/useActor.ts": "React Query hook that manages backend actor initialization with support for both authenticated (via Internet Identity) and anonymous actors, including automatic query invalidation on identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React context provider and hook for Internet Identity authentication using @dfinity/auth-client, managing login state, identity persistence, and delegation validation.",
+  "frontend/src/hooks/useQueries.ts": "React Query hook for calling the backend `greet` function with logging, error handling, and retry logic.",
+  "frontend/src/index.css": "Global styles with Tailwind imports, custom OKLCH-based warm earthy color palette (terracotta, sage, cream), and Google Fonts integration for Outfit and Inter typefaces.",
+  "frontend/src/main.tsx": "React application entry point that sets up the root with QueryClient, InternetIdentityProvider, and renders the App component.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration defining a custom design system with warm earthy colors (terracotta, sage, cream), OKLCH color space, custom fonts (Inter, Outfit), and extended theme utilities including animations and shadows.",
+  "project_state.json": "Project state tracking document showing an app with landing page and visual theme features implemented, with a known issue of non-working click interactions currently being debugged."
+}
